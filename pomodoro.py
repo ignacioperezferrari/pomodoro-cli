@@ -63,7 +63,7 @@ def show_stats():
     total_sessions = [s for s in log if s["type"] == "work"]
 
     clear()
-    print(f"\n{BOLD}{CYAN}  Estadisticas Pomodoro{RESET}\n")
+    print(f"\n{BOLD}{CYAN}  Estadísticas Pomodoro{RESET}\n")
     print(f"  Hoy ({today}):  {GREEN}{len(today_sessions)} pomodoros{RESET}  ({len(today_sessions)*25} min de trabajo)")
     print(f"  Total:         {GREEN}{len(total_sessions)} pomodoros{RESET}  ({len(total_sessions)*25} min)\n")
 
